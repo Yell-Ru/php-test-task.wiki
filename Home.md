@@ -7,7 +7,7 @@
 ```
 $shapes = [ 
     ['type' => 'circle', 'params' => [...]],
-    ['type' => 'curcle', 'params' => [...]]
+    ['type' => 'circle', 'params' => [...]]
 ];
 ```
 
